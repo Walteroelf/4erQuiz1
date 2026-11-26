@@ -15,7 +15,7 @@
  * enthält deshalb den Ordner der App, und beim Aufräumen werden nur
  * die eigenen alten Fassungen gelöscht.
  */
-const CACHE_VERSION = "v34";
+const CACHE_VERSION = "v35";
 const CACHE_PREFIX =
   "4er-quiz:" + new URL(self.registration.scope).pathname + ":";
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
@@ -29,7 +29,7 @@ const CORE_FILES = [
   "./",
   "./index.html",
   "./design.css?v=3",
-  "./style.css?v=1",
+  "./style.css?v=2",
   "./opencv.js",
   "./schriften/andika-400.woff2",
   "./schriften/andika-700.woff2",

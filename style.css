@@ -521,6 +521,55 @@ button.danger {
   margin-top: 16px;
 }
 
+/* Einleitung: vier nummerierte Schritte */
+.intro-lead {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.intro-steps {
+  display: grid;
+  gap: 12px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+  counter-reset: schritt;
+}
+
+.intro-steps li {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  column-gap: 14px;
+  align-items: center;
+  counter-increment: schritt;
+}
+
+.intro-steps li::before {
+  content: counter(schritt);
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--gelb);
+  color: var(--dunkelblau);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.intro-steps strong {
+  font-size: 1.2rem;
+}
+
+.intro-tips summary {
+  min-height: 48px;
+  display: list-item;
+  align-content: center;
+  cursor: pointer;
+  color: var(--akzent-text);
+}
+
 /*
  * Downloads mit kleiner Vorschau: drei Kacheln nebeneinander,
  * auf schmalen Bildschirmen untereinander.
